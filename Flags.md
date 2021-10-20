@@ -1,6 +1,6 @@
 # Introduction to flags
 
-### What are flags?
+### What are flags
 
 Sleep most is using flags for world specific configurations. Everything that is a flag is a property that can be configured per world. This is different for configurations such as messages which will be the same for all worlds.
 
