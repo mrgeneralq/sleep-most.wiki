@@ -1,3 +1,24 @@
+# Introduction to flags
+
+### What are flags?
+
+Sleep most is using flags for world specific configurations. Everything that is a flag is a property that can be configured per world. This is different for configurations such as messages which will be the same for all worlds.
+
+### How to use flags
+
+Whenever the world is enabled, all flags will automatically be prepared in the config file for that world. In order to configure the flags, you can use the following command:
+
+```
+/sm setflag <flagName> <flagValue>
+```
+
+---
+
+```
+It is not recommended to make manual changes to the config files for setting the flags.
+```
+
+
 # Overview of all available flags
 
 Below you can find a full list of all available flags and the expected value or format. All the flag values can be configured by using the command
