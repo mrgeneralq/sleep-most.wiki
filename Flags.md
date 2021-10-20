@@ -12,11 +12,7 @@ Whenever the world is enabled, all flags will automatically be prepared in the c
 /sm setflag <flagName> <flagValue>
 ```
 
----
-
-```
-It is not recommended to make manual changes to the config files for setting the flags.
-```
+**NOTE:** It is not recommended to make manual changes to the config files for setting the flags.
 
 
 # Overview of all available flags
