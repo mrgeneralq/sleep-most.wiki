@@ -10,5 +10,6 @@
 | /sm info                         | sleepmost.info    | Show a list of all flags for that world                     |
 | /sm version                      | sleepmost.version | Show the version number you are running                     |
 | /sm reload                       | sleepmost.reload  | Reload the config file                                      |
+| /sm bed                          | sleepmost.bed     | Teleport to your nearest bed location                       |
 | /sm setops                       | sleepmost.setops  | Configure one player sleep                                  |
 | /sm sleep                        | sleepmost.sleep   | Allow the player to sleep without entering the bed          |
