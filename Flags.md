@@ -24,19 +24,20 @@ Below you can find a full list of all available flags and the expected value or 
 ```
 
 | Flag Name            | Expected value        | Description                                                                                                                           |
-| -------------------- | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| percentage-required  | decimal               | Percentage required to skip the night for that world                                                                                  |
-| mob-no-target        | true \| false         | When true, mobs will not attack  you when in the bed                                                                                  |
-| use-exempt           | true \| false         | When set to true, players with the **sleepmost.exempt** permission will not be counted as required to sleep                           |
-| use-afk              | true \| false         | When set to true, AFK players will not be counted as required to sleep                                                                |
-| prevent-sleep        | true \| false         | When set to true, players cannot sleep in that world                                                                                  |
-| prevent-phantom      | true \|false          | Prevent phantoms from spawning and reset the counter after sleeping                                                                   |
-| nightcycle-animation | true \| false         | Show animation of time speeding up after sleeping                                                                                     |
-| storm-sleep          | true \| false         | Allow players to sleep during thunderstorms                                                                                           |
-| calculation-method   | percentage \| players | Set the type of calculating when players required to sleep is met.                                                                    |
-| players-required     | number                | Set the number of players required to sleep if the calculation method is set to players                                               |
-| skip-delay           | number                | Set the amount in seconds between skipping night/storm and the player going to sleep                                                  |
-| heal                 | true \| false         | Heal the player after sleeping                                                                                                        |
-| feed                 | true \| false         | Feed the player after sleeping                                                                                                        |
-| exempt-below-y       | number                | All players below the given Y-axis (miners) will not be included as sleepers. if the value is set to -1, the calculation is not used. |
-
+| -------------------- | --------------------- | --------------------------------------------------------------------------------------------------------------
+| percentage-required  | decimal               | Percentage required to skip the night for that world
+| mob-no-target        | true \| false         | When true, mobs will not attack  you when in the bed
+| use-exempt           | true \| false         | When set to true, players with the **sleepmost.exempt** permission will not be counted as required to sleep
+| use-afk              | true \| false         | When set to true, AFK players will not be counted as required to sleep
+| prevent-sleep        | true \| false         | When set to true, players cannot sleep in that world
+| prevent-phantom      | true \|false          | Prevent phantoms from spawning and reset the counter after sleeping
+| nightcycle-animation | true \| false         | Show animation of time speeding up after sleeping
+| storm-sleep          | true \| false         | Allow players to sleep during thunderstorms
+| calculation-method   | percentage \| players | Set the type of calculating when players required to sleep is met.
+| players-required     | number                | Set the number of players required to sleep if the calculation method is set to players 
+| skip-delay           | number                | Set the amount in seconds between skipping night/storm and the player going to sleep
+| heal                 | true \| false         | Heal the player after sleeping
+| feed                 | true \| false         | Feed the player after sleeping
+| exempt-below-y       | number                | All players below the given Y-axis (miners) will not be included as sleepers. if the value is set to -1, the calculation is not used.
+| allow-cmd-sleep      | true \| false         | When set to true, the player can use the /sm sleep command
+| clock-animation      | true \| false         | When set to true, the clock animation will play if the nightcylce-animation is enabled
