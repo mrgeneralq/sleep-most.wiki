@@ -1,6 +1,8 @@
 # General
 - [Features](https://github.com/mrgeneralq/sleep-most/wiki#features)  
 - [Installation](https://github.com/mrgeneralq/sleep-most/wiki#installation)  
+- ```sh
+config.yml```
 - [Commands](https://github.com/mrgeneralq/sleep-most/wiki/Commands)  
 - [Permissions](https://github.com/mrgeneralq/sleep-most/wiki/Permissions)  
 - [Placeholders](https://github.com/mrgeneralq/sleep-most/wiki/Placeholders)  
