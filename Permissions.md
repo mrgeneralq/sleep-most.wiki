@@ -1,5 +1,7 @@
 # Overview Permissions
 
+> **NOTE:** You may need a permission plugin to be able to give out permissions. Some recommended permission plugins are Luckperms, PermissionsEx and PowerRanks
+
 | permission        | description                                                 |
 | ----------------- | ----------------------------------------------------------- |
 | sleepmost.help    | Open the help menu                                          |
