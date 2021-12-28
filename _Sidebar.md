@@ -14,4 +14,5 @@
 [All flags available](https://github.com/mrgeneralq/sleep-most/wiki/Flags#overview-flags)
 
 # Shortcuts
-[1 Player Sleep](https://github.com/mrgeneralq/sleep-most/wiki/1-Player-Sleep)
+[1 Player Sleep](https://github.com/mrgeneralq/sleep-most/wiki/1-Player-Sleep)  
+[AFK detection](https://github.com/mrgeneralq/sleep-most/wiki/Configure-AFK-detection)
