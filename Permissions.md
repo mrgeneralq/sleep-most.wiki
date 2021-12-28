@@ -16,5 +16,6 @@
 | sleepmost.setops  | Configure one player sleep                                  |
 | sleepmost.sleep   | Allow the player to sleep without entering the bed          |
 | sleepmost.exempt  | Get excluded in the sleep requirement                       |
+| sleepmost.notify  | Negate this permission to get rid of "World not enabled" message |
 
 For information about commands related to these permissions, read [Commands](https://github.com/mrgeneralq/sleep-most/wiki/Commands)
