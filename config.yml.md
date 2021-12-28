@@ -1,3 +1,4 @@
+NOTE: It is recommended to change any flags with the in-game commands displayed in [flags] page instead of changing directly inside config.yml.
 ```# WELCOME TO THE OFFICIAL SLEEP-MOST PLUGIN
 # AUTHORS: MrGeneralQ, HorrendousEntity
 # CONTRIBUTORS: Nozemi
