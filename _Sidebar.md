@@ -2,6 +2,10 @@
 [Features](https://github.com/mrgeneralq/sleep-most/wiki#features)  
 [Installation](https://github.com/mrgeneralq/sleep-most/wiki#installation)
 
+# Flags
+[Introduction](https://github.com/mrgeneralq/sleep-most/wiki/Flags#introduction-to-flags)  
+[All flags available](https://github.com/mrgeneralq/sleep-most/wiki/Flags#overview-flags)
+
 # Commands
 [Commands](https://github.com/mrgeneralq/sleep-most/wiki/Commands)
 
