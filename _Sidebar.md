@@ -1,6 +1,6 @@
 # Introduction
 [Features](https://github.com/mrgeneralq/sleep-most/wiki#features)
-[Installation]
+[Installation](https://github.com/mrgeneralq/sleep-most/wiki#installation)
 
 # Commands
 [Commands](https://github.com/mrgeneralq/sleep-most/wiki/Commands)
