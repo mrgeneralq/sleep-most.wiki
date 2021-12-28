@@ -1,4 +1,4 @@
-**NOTE:** It is recommended to change any flags with the in-game commands displayed in [flags](https://github.com/mrgeneralq/sleep-most/wiki/Flags#introduction-to-flags) page instead of changing directly inside config.yml.
+> **NOTE:** It is recommended to change any flags with the in-game commands displayed in [flags](https://github.com/mrgeneralq/sleep-most/wiki/Flags#introduction-to-flags) page instead of changing directly inside config.yml.
 ```# WELCOME TO THE OFFICIAL SLEEP-MOST PLUGIN
 # AUTHORS: MrGeneralQ, HorrendousEntity
 # CONTRIBUTORS: Nozemi
