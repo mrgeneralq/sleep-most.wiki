@@ -18,6 +18,9 @@ Welcome to the sleep most Wiki. On this Wiki, you can find all the documentation
 * plugin will auto-check on login if there is a newer version
 * detect AFK players (**new**)
 
-### Installation
+## Installation
 
-*Maintenance*
+System Requirements
+- A plugin-based server. (Bukkit, Spigot or Paper servers works perfectly fine).
+- Minecraft 1.8 or newer.
+- **Optional but recommended:** PlaceholderAPI plugin (To use placeholders outside of the plugin).
