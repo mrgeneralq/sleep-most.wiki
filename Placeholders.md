@@ -1,5 +1,5 @@
 # SleepMost-placeholders
-*These only works within SleepMost plugin file. If you want to use any placeholders outside of SleepMost, check out PlaceholderAPI list.
+*These only works within SleepMost plugin file. If you want to use any placeholders outside of SleepMost, check out [PlaceholderAPI](https://github.com/mrgeneralq/sleep-most/wiki/Placeholders#placeholderapi) list.
 
 | placeholder               | description                                                 |
 | ------------------------- | ----------------------------------------------------------- |
