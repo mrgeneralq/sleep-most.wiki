@@ -6,7 +6,8 @@
 - [Permissions](https://github.com/mrgeneralq/sleep-most/wiki/Permissions)  
 - [Placeholders](https://github.com/mrgeneralq/sleep-most/wiki/Placeholders)  
 [Sleepmost-placeholders](https://github.com/mrgeneralq/sleep-most/wiki/Placeholders#sleepmost-placeholders)  
-[PlaceholderAPI](https://github.com/mrgeneralq/sleep-most/wiki/Placeholders#placeholderapi)
+[PlaceholderAPI](https://github.com/mrgeneralq/sleep-most/wiki/Placeholders#placeholderapi)  
+- Q&A
 
 # Flags
 [Introduction](https://github.com/mrgeneralq/sleep-most/wiki/Flags#introduction-to-flags)  
@@ -14,5 +15,3 @@
 
 # Shortcuts
 [1 Player Sleep](https://github.com/mrgeneralq/sleep-most/wiki/1-Player-Sleep)
-
-# Q&A
