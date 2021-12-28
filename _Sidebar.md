@@ -4,8 +4,8 @@
 - [Commands](https://github.com/mrgeneralq/sleep-most/wiki/Commands)  
 - [Permissions](https://github.com/mrgeneralq/sleep-most/wiki/Permissions)  
 - [Placeholders](https://github.com/mrgeneralq/sleep-most/wiki/Placeholders)  
-* [Sleepmost-placeholders](https://github.com/mrgeneralq/sleep-most/wiki/Placeholders#sleepmost-placeholders)  
-* [PlaceholderAPI](https://github.com/mrgeneralq/sleep-most/wiki/Placeholders#placeholderapi)
+[Sleepmost-placeholders](https://github.com/mrgeneralq/sleep-most/wiki/Placeholders#sleepmost-placeholders)  
+[PlaceholderAPI](https://github.com/mrgeneralq/sleep-most/wiki/Placeholders#placeholderapi)
 
 # Flags
 [Introduction](https://github.com/mrgeneralq/sleep-most/wiki/Flags#introduction-to-flags)  
