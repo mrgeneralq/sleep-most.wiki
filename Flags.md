@@ -38,10 +38,9 @@ Below you can find a full list of all available flags and the expected value or 
 | skip-delay           | number                | Set the amount in seconds between skipping night/storm and the player going to sleep
 | heal                 | true \| false         | Heal the player after sleeping
 | feed                 | true \| false         | Feed the player after sleeping
-| exempt-below-y       | number                | All players below the given Y-axis (miners) will not be included as sleepers. if the value is set to -1, 
-the calculation is not used.
+| exempt-below-y       | number                | All players below the given Y-axis (miners) will not be included as sleepers. -1 = disabled
 | exempt-creative      | true \| false         | When set to true, creative players wil not be taken into account for the amount of required sleeping players
-| exempt-creative      | true \| false         | When set to true, spectator players wil not be taken into account for the amount of required sleeping players
+| exempt-spectator      | true \| false         | When set to true, spectator players wil not be taken into account for the amount of required sleeping players
 | allow-cmd-sleep      | true \| false         | When enabled, the player can use the /sm sleep command
 | clock-animation      | true \| false         | When enabled, the clock animation will play if the nightcylce-animation is enabled
 | use-bossbar          | true \| false         | When enabled, a bossbar will be visible to show how many players are asleep (appears when first person goes to sleep
