@@ -25,4 +25,4 @@
 | %sleepmost_players-required%   | Display the number of players required to sleep.            |
 | %sleepmost_sleeping%           | Display wether you are sleeping or not.                     |
 | %sleepmost_remaining-count%    | Display the remaining amount to sleep.                      |
-| %sleepmost_<flagName>_flag%    | Display the value of the specific flag                      |
+| %sleepmost_<flagName>_flag%    | Display the value of the specific flag.                     |
