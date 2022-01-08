@@ -3,24 +3,24 @@
 
 | placeholder               | description                                                 |
 | ------------------------- | ----------------------------------------------------------- |
-| %sleeping%                | Open the help menu                                          |
-| %required%                | Enable sleepmost for the world you are in                   |
-| %sleeping-count%          | Disable sleepmost for the world you are in                  |
-| %sleeping-required-count% | Set a flag value for the world you are in                   |
-| %version%                 | Reset all flag values of sleepmost to their default values. |
-| %latest-version%          | Show a list of all flags for that world                     |
-| %updateLink%              | Show the version number you are running                     |
-| %player%                  | Reload the config file                                      |
-| %dplayer%                 | Teleport to your nearest bed location                       |
-| %world%                   | Configure one player sleep                                  |
-| %skip-cause%              | Allow the player to sleep without entering the bed          |
-| %remaining%               | Get excluded in the sleep requirement                       |
+| %sleeping%                | Display wether you are sleeping or not.                     |
+| %required%                | Display how many players are required to sleep.             |
+| %sleeping-count%          | Display how many players are sleeping.                      |
+| %sleeping-required-count% | Display how many players are required to sleep.             |
+| %version%                 | Display current Sleep-Most version.                         |
+| %latest-version%          | Display latest Sleep-Most version available.                |
+| %updateLink%              | Display the update-link for Sleep-Most.                     |
+| %player%                  | Display playername.                                         |
+| %dplayer%                 | Display displayname.                                        |
+| %world%                   | Display worldname.                                          |
+| %skip-cause%              | Display the reason for skipping the night.                  |
+| %remaining%               | Display the remaining time of sleep.                        |
 
 # PlaceholderAPI
 
 | placeholder                    | description                                                 |
 | ------------------------------ | ----------------------------------------------------------- |
-| %sleepmost_sleeping-percentage%|Empty                                                        |
+| %sleepmost_sleeping-percentage%| Empty                                                        |
 | %sleepmost_sleeping-count%     | Empty                                                       |
 | %sleepmost_players-required%   | Empty                                                       |
 | %sleepmost_sleeping%           | Set a flag value for the world you are in                   |
