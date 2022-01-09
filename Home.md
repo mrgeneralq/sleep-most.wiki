@@ -17,6 +17,8 @@ Welcome to the sleep most Wiki. On this Wiki, you can find all the documentation
 * use flags to define properties for each world
 * plugin will auto-check on login if there is a newer version
 * detect AFK players (**new**)
+* **NEW:** Clock Animation
+* **NEW:** Customizable bossbar
 
 ## Installation
 
