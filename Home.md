@@ -1,3 +1,5 @@
+# THIS WIKI IS OUTDATED. PLEASE GO TO https://mrgeneralq.gitbook.io/sleepmost/
+
 # Sleep Most
 
 Welcome to the sleep most Wiki. On this Wiki, you can find all the documentation you need in order to fully understand and configure sleep most.
